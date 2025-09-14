@@ -1,0 +1,19 @@
+﻿# dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# builds / caches
+client/dist/
+.vite/
+*.log
+
+# env & local data
+.env
+server/.env
+client/.env
+server/data/approvals.json
+
+# OS junk
+.DS_Store
+Thumbs.db

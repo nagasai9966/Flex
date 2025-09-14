@@ -1,0 +1,130 @@
+{
+  "status": "success",
+  "result": [
+    {
+      "id": 7453,
+      "type": "host-to-guest",
+      "status": "published",
+      "rating": null,
+      "publicReview": "Shane and family are wonderful! Would definitely host again :)",
+      "reviewCategory": [
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "respect_house_rules",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2020-08-21 22:45:14",
+      "guestName": "Shane Finkelstein",
+      "listingName": "2B N1 A - 29 Shoreditch Heights",
+      "listingId": 1001
+    },
+    {
+      "id": 7454,
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 8,
+      "publicReview": "Great location, a bit noisy at night.",
+      "reviewCategory": [
+        {
+          "category": "location",
+          "rating": 9
+        },
+        {
+          "category": "cleanliness",
+          "rating": 8
+        },
+        {
+          "category": "check_in",
+          "rating": 7
+        }
+      ],
+      "submittedAt": "2021-05-10 14:10:00",
+      "guestName": "Amira Khan",
+      "listingName": "Loft 12 - Camden Market View",
+      "listingId": 1002
+    },
+    {
+      "id": 7455,
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 9,
+      "publicReview": "Loved the modern decor and the host was responsive.",
+      "reviewCategory": [
+        {
+          "category": "communication",
+          "rating": 10
+        },
+        {
+          "category": "cleanliness",
+          "rating": 9
+        },
+        {
+          "category": "accuracy",
+          "rating": 8
+        }
+      ],
+      "submittedAt": "2022-02-18 09:25:00",
+      "guestName": "Diego Mart\u00ednez",
+      "listingName": "2B N1 A - 29 Shoreditch Heights",
+      "listingId": 1001
+    },
+    {
+      "id": 7456,
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 6,
+      "publicReview": "Wi-Fi was spotty but everything else was fine.",
+      "reviewCategory": [
+        {
+          "category": "wifi",
+          "rating": 5
+        },
+        {
+          "category": "cleanliness",
+          "rating": 7
+        },
+        {
+          "category": "value",
+          "rating": 6
+        }
+      ],
+      "submittedAt": "2023-11-03 17:40:00",
+      "guestName": "Hannah Lee",
+      "listingName": "Riverside Studio - Thames View",
+      "listingId": 1003
+    },
+    {
+      "id": 7457,
+      "type": "guest-to-host",
+      "status": "published",
+      "rating": 10,
+      "publicReview": "Perfect stay. Quiet, clean, and great host.",
+      "reviewCategory": [
+        {
+          "category": "location",
+          "rating": 10
+        },
+        {
+          "category": "cleanliness",
+          "rating": 10
+        },
+        {
+          "category": "communication",
+          "rating": 10
+        }
+      ],
+      "submittedAt": "2024-08-12 12:00:00",
+      "guestName": "Nina Petrova",
+      "listingName": "Loft 12 - Camden Market View",
+      "listingId": 1002
+    }
+  ]
+}
